@@ -2,7 +2,7 @@
 <html>
 <head>
   <style>
-     {15}
+  .error-banner {       background-color: #f8d7da;       color: #721c24;       padding: 10px;       font-weight: bold;       font-family: Arial, sans-serif;       border: 1px solid #f5c6cb;     }     .section-title {       font-weight: bold;       margin-top: 15px;     }     .content {       font-family: Arial, sans-serif;       font-size: 14px;     }     .content ul {       margin-top: 5px;     }     .content a {       color: #4a90e2;       text-decoration: underline;     }
   </style>
 </head>
 <body>
