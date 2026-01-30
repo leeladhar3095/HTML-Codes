@@ -1,0 +1,53 @@
+<html>
+   <body style="font-size:13px;font-family:arial;color:#444343;font-weight:bold;">
+      <p>Dear User,</p>
+      <p>Please find the Error Details below</p>
+      <br>  
+      <table cellpadding="9" style="width:100%;color:white;font-family:arial;font-size:12px;font-weight: bold;">
+         <tr>
+            <td style="background-color:#FF1919;">Error Details</td>
+         </tr>
+      </table>
+      <br>    
+      <table  cellspacing="20" align="center"style=" table-layout:fixed; width:100%;font-family:arial;font-size:12px;border: solid 1px #F51919;padding:15px 15px">
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Atom Name</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px">{1}</td>
+            <td style="width:150px;font-size:11px;font-weight: bold;color:#444343;">Account Id</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11px;padding:5px">{2}</td>
+         </tr>
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Application Name</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{3}</td>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Process Name</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11px;padding:5px">{4}</td>
+         </tr>
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Environment Name</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{5}</td>
+            <td style="width:150px;font-size:11px;font-weight: bold;color:#444343;">Error Time</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11px;padding:5px">{6}</td>
+         </tr>
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Error Message</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">In {4} Process, {7}</td>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Error Folder</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{8}</td>
+         </tr>
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Execution Id</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;"><a href="https://platform.boomi.com/AtomSphere.html#reporting;accountId={2};executionId={9}">{9}</a></td>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Component Id</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{10}</td>
+         </tr>
+         <tr>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Incident Number</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{11}</td>
+            <td style="width:150px;font-size:11px;color:#444343;font-weight: bold;">Reported By</td>
+            <td style="border: solid 1px #E9E8E8;font-size:11pxpadding:5px;">{12}</td>
+         </tr>
+         <br>
+      </table>
+      <br>
+   </body>
+</html>
