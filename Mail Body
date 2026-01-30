@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+     {15}
+  </style>
+</head>
+<body>
+
+  <div class="error-banner">
+    An error occurred during the integration process. Please find the details below.
+  </div>
+
+  <div class="content">
+    <div class="section-title">Execution Details:</div>
+    <ul>
+      <li>ExecutionID : {1}</li>
+      <li>Timestamp: {2}</li>
+      <li>Environment: {3}</li>
+      <li>Runtime: {4}</li>
+      <li>Node ID: {5}</li>
+    </ul>
+
+    <div class="section-title">Process Details:</div>
+    <ul>
+      <li>Process Name: {6}</li>
+      <li>Process Id: {7}</li>
+      <li>Source System : {8}</li>
+      <li>Target System: {9}</li>
+    </ul>
+
+    <div class="section-title">Error Details:</div>
+    <ul>
+      <li>Code: {10}</li>
+      <li>Message Summary: {11} encountered {16} document error(s) out of {17} total documents</li>
+      <li>Stack Trace:</li>
+   <ul>{12}</ul>
+      <li>Additional Tracking ID(File Name): {13}</li>
+    </ul>
+    <p>For additional details see <a href="{14}{1}">Process Reporting</a></p>
+  </div>
+</body>
+</html>
